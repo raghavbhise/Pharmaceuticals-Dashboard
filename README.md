@@ -17,16 +17,16 @@ Speedup Pharmaceuticals sells indirectly through regional distributors and recei
 ## 🖼️ Dashboard Screenshots
 
 ### 1. Data Model (Star Schema)
-<img src="screenshots/01_star_schema_model.png" alt="Power BI Star Schema Data Model" width="100%" />
+<img src="Screenshots/01_star_schema_model.png" alt="Power BI Star Schema Data Model" width="100%" />
 
 ### 2. Executive Summary — Overview
-<img src="screenshots/02_executive_summary.png" alt="Executive Summary Dashboard" width="100%" />
+<img src="Screenshots/02_executive_summary.png" alt="Executive Summary Dashboard" width="100%" />
 
 ### 3. Distributor & Customer Analysis — Top Performers & Map
-<img src="screenshots/03_distributor_customer_top.png" alt="Top Distributors, Customers, and Cities Map" width="100%" />
+<img src="Screenshots/03_distributor_customer_top.png" alt="Top Distributors, Customers, and Cities Map" width="100%" />
 
 ### 4. Sales Team Performance — Top Performers from Managers and Representatives
-<img src="screenshots/04_sales_team_performance.png" alt="Top Distributors, Customers, and Cities Map" width="100%" />
+<img src="Screenshots/04_sales_team_performance.png" alt="Top Distributors, Customers, and Cities Map" width="100%" />
 
 ---
 
